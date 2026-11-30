@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>E-book grátis: O Guia do Tênis Perfeito | LGC</title>
+<meta name="description" content="Baixe grátis o e-book da LGC com 5 dicas para escolher o tênis perfeito: estilo, conforto, tamanho certo e como reconhecer um original.">
+<link rel="icon" href="img/logo-lgc-gradiente.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <a class="logo" href="#topo"><img src="img/logo-lgc-gradiente.png" alt="LGC"></a>
+    <nav class="menu">
+      <a class="link" href="#aprenda">O que você aprende</a>
+      <a class="link" href="#lgc">Sobre a LGC</a>
+      <a class="link" href="#duvidas">Dúvidas</a>
+      <a class="btn-borda" href="#formulario">Baixar grátis</a>
+    </nav>
+  </div>
+</header>
+
+<main id="topo">
+
+  <!-- ===== HERO + FORMULÁRIO ===== -->
+  <div class="container hero">
+    <div>
+      <span class="selo">E-book gratuito · LGC</span>
+      <h1>Escolha o tênis perfeito <span>sem errar.</span></h1>
+      <p class="sub-hero">5 dicas para escolher com estilo, conforto e a certeza de levar um original. Direto ao ponto, em 9 páginas.</p>
+      <ul class="lista">
+        <li>Como escolher pelo uso e pelo seu estilo</li>
+        <li>Como acertar o tamanho medindo o pé em casa</li>
+        <li>Os sinais para reconhecer um tênis original</li>
+        <li>Checklist final para usar na hora da compra</li>
+      </ul>
+      <div class="mini-capa">
+        <img src="img/ebook-capa.jpg" alt="Capa do e-book O Guia do Tênis Perfeito">
+        <span>PDF com 9 páginas · Download imediato após o cadastro</span>
+      </div>
+    </div>
+
+    <div class="card" id="formulario">
+      <form id="form-lead" novalidate>
+        <h2>Baixe agora, é grátis</h2>
+        <p class="sub">Preencha seu nome e WhatsApp para liberar o download.</p>
+
+        <label for="nome">Nome</label>
+        <input type="text" id="nome" name="nome" placeholder="Seu nome" autocomplete="name" required>
+
+        <label for="whatsapp">WhatsApp</label>
+        <input type="tel" id="whatsapp" name="whatsapp" placeholder="(00) 00000-0000" autocomplete="tel" inputmode="numeric" required>
+
+        <label for="email">E-mail <span class="opcional">(opcional)</span></label>
+        <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" autocomplete="email">
+
+        <!-- Honeypot -->
+        <div class="hp" aria-hidden="true">
+          <label for="site">Não preencha este campo</label>
+          <input type="text" id="site" name="site" tabindex="-1" autocomplete="off">
+        </div>
+
+        <!-- Captcha de soma simples -->
+        <label for="captcha">Verificação anti-robô</label>
+        <div class="captcha">
+          <span id="pergunta"></span>
+          <input type="number" id="captcha" placeholder="Resposta" inputmode="numeric">
+        </div>
+
+        <div class="lgpd">
+          <input type="checkbox" id="aceite">
+          <label for="aceite">Aceito receber o e-book e novidades da LGC pelo WhatsApp e concordo com a <a href="#">política de privacidade</a>.</label>
+        </div>
+
+        <div class="erro" id="erro" role="alert"></div>
+        <button type="submit" id="btn">Quero meu e-book</button>
+        <p class="seguro">Seus dados ficam seguros e você pode pedir para sair quando quiser.</p>
+      </form>
+
+      <div class="sucesso" id="sucesso">
+        <div class="icone" aria-hidden="true">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+        </div>
+        <h2>Prontinho!</h2>
+        <p>Seu e-book está liberado. Boa leitura e boas escolhas!</p>
+        <a class="btn" href="ebook.pdf" download="O-Guia-do-Tenis-Perfeito-LGC.pdf">Baixar e-book (PDF)</a>
+        <a class="btn btn-secundario" href="https://wa.me/5515996642289?text=Ol%C3%A1!%20Baixei%20o%20e-book%20e%20quero%20conhecer%20o%20cat%C3%A1logo%20da%20LGC." target="_blank" rel="noopener">Ver catálogo no WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== DORES ===== -->
+  <section class="borda-topo">
+    <div class="container">
+      <p class="rotulo">Já passou por isso?</p>
+      <h2 class="titulo-secao">Dez abas abertas, mil modelos e as mesmas três dúvidas.</h2>
+      <p class="texto-secao">Escolher um tênis parece simples, até a hora de decidir. Este guia descomplica a escolha para você comprar com confiança e usar com orgulho.</p>
+      <div class="grid3">
+        <div class="item"><h3>“Combina comigo?”</h3><p>Silhueta, cor e cano mudam todo o visual. Você aprende a escolher pelo seu estilo e pela sua rotina.</p></div>
+        <div class="item"><h3>“Vai servir?”</h3><p>A numeração muda de marca para marca. Você aprende a medir o pé em casa, em dois minutos.</p></div>
+        <div class="item destaque"><h3>“É original mesmo?”</h3><p>Você aprende a conferir acabamento, etiqueta, preço e nota fiscal antes de pagar.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== BENEFÍCIOS / DICAS ===== -->
+  <section id="aprenda">
+    <div class="container">
+      <p class="rotulo">Dentro do e-book</p>
+      <h2 class="titulo-secao" style="margin-bottom:48px">5 dicas que você usa já na próxima compra.</h2>
+      <div class="grid3">
+        <article class="dica"><img src="img/dica1-uso.jpg" alt="Fileira de tênis de vários modelos"><div class="corpo"><p class="num">DICA 01</p><h3>Comece pelo uso, não pela foto</h3><p>Corrida, dia a dia ou skate: o tipo certo dura mais e é mais confortável.</p></div></article>
+        <article class="dica"><img src="img/dica2-silhueta.jpg" alt="Tênis de cano baixo visto de perfil"><div class="corpo"><p class="num">DICA 02</p><h3>Encontre a sua silhueta</h3><p>Cano baixo, médio ou alto, e as cores que combinam com o seu guarda-roupa.</p></div></article>
+        <article class="dica"><img src="img/dica3-tamanho.jpg" alt="Fita métrica em close" style="object-position:50% 60%"><div class="corpo"><p class="num">DICA 03</p><h3>Acerte no tamanho</h3><p>Como medir o pé em centímetros e usar a tabela de medidas do modelo.</p></div></article>
+        <article class="dica"><img src="img/dica4-original.jpg" alt="Tênis apoiado sobre a caixa"><div class="corpo"><p class="num">DICA 04</p><h3>Reconheça um original</h3><p>Costuras, etiqueta, código do modelo e preço: os sinais que você deve conferir.</p></div></article>
+        <article class="dica"><img src="img/dica5-tendencias.jpg" alt="Tênis sob luz de destaque em fundo escuro"><div class="corpo"><p class="num">DICA 05</p><h3>Tendência sem perder a identidade</h3><p>Como acompanhar lançamentos sem cair na compra por impulso.</p></div></article>
+        <div class="bonus">
+          <div><p class="num" style="font-family:'Montserrat',sans-serif;font-weight:800;letter-spacing:.2em;font-size:.85rem;margin-bottom:6px">BÔNUS</p><h3>Checklist do Tênis Perfeito</h3><p>Cinco itens para conferir antes de fechar qualquer compra. Imprima ou salve no celular.</p></div>
+          <a class="btn" href="#formulario">Receber o e-book</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRÉVIA ===== -->
+  <section class="previa">
+    <div class="container">
+      <div>
+        <p class="rotulo">Dê uma espiada</p>
+        <h2 class="titulo-secao">Leitura rápida, visual de revista.</h2>
+        <p class="texto-secao" style="margin-bottom:28px">Cada dica tem uma explicação curta, um passo prático para aplicar hoje e um alerta de erro comum. Sem enrolação e sem jargão.</p>
+        <ul class="lista">
+          <li>“Na prática”: um passo concreto em cada dica</li>
+          <li>Termos do mundo sneaker explicados</li>
+          <li>Checklist final para marcar</li>
+        </ul>
+      </div>
+      <div class="paginas">
+        <img src="img/ebook-pagina-dica.jpg" alt="Página da dica 02 do e-book">
+        <img src="img/ebook-pagina-checklist.jpg" alt="Página de checklist do e-book">
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROVA SOCIAL (troque os textos entre colchetes por dados reais) ===== -->
+  <section id="depoimentos">
+    <div class="container">
+      <p class="rotulo">Prova social</p>
+      <h2 class="titulo-secao" style="margin-bottom:48px">Quem comprou, <span>recomenda.</span></h2>
+      <div class="grid3">
+        <figure class="depoimento"><blockquote>[Cole aqui o depoimento real do cliente, com as palavras dele.]</blockquote><figcaption class="autor"><span class="avatar" aria-hidden="true">A</span><span><strong>[Nome do cliente]</strong><small>[Cidade – UF] · [Modelo comprado]</small></span></figcaption></figure>
+        <figure class="depoimento"><blockquote>[Cole aqui o depoimento real do cliente, com as palavras dele.]</blockquote><figcaption class="autor"><span class="avatar" aria-hidden="true">B</span><span><strong>[Nome do cliente]</strong><small>[Cidade – UF] · [Modelo comprado]</small></span></figcaption></figure>
+        <figure class="depoimento"><blockquote>[Cole aqui o depoimento real do cliente, com as palavras dele.]</blockquote><figcaption class="autor"><span class="avatar" aria-hidden="true">C</span><span><strong>[Nome do cliente]</strong><small>[Cidade – UF] · [Modelo comprado]</small></span></figcaption></figure>
+      </div>
+      <div class="grid3 numeros">
+        <div class="numero"><strong>[000]+</strong><span>pares vendidos</span></div>
+        <div class="numero"><strong>[000]+</strong><span>clientes atendidos</span></div>
+        <div class="numero"><strong>[0.000]</strong><span>seguidores no Instagram</span></div>
+      </div>
+      <p style="margin-top:36px;color:var(--cor-cinza);font-size:.95rem">Veja mais clientes e entregas no Instagram: <a href="https://instagram.com/olucass.7z" target="_blank" rel="noopener">@olucass.7z</a></p>
+    </div>
+  </section>
+
+  <!-- ===== SOBRE ===== -->
+  <section class="sobre borda-topo" id="lgc">
+    <div class="container">
+      <div class="foto"><img src="img/sobre-lgc.jpg" alt="Tênis branco na rua"></div>
+      <div>
+        <p class="rotulo">Quem está por trás</p>
+        <h2 class="titulo-secao">A LGC é para quem vive a cultura sneaker.</h2>
+        <p class="texto-secao" style="margin-bottom:32px">Selecionamos tênis esportivos, casuais e urbanos, incluindo lançamentos e modelos exclusivos, para quem leva estilo a sério.</p>
+        <div class="selos">
+          <div><strong>100% original</strong><span>Produtos autênticos</span></div>
+          <div><strong>Nota fiscal</strong><span>Em todas as compras</span></div>
+          <div><strong>Garantia</strong><span>Compra com segurança</span></div>
+          <div><strong>Envio Brasil</strong><span>Para todo o país</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="borda-topo" id="duvidas">
+    <div class="container faq">
+      <p class="rotulo">Dúvidas</p>
+      <h2 class="titulo-secao" style="margin-bottom:36px">Perguntas frequentes</h2>
+      <details><summary>O e-book é gratuito mesmo?</summary><p>Sim. Você não paga nada e não precisa comprar nada para receber.</p></details>
+      <details><summary>Como eu recebo?</summary><p>Preencha seu nome e WhatsApp no formulário. O botão de download aparece na hora, logo depois do cadastro.</p></details>
+      <details><summary>É para quem está começando?</summary><p>É para quem está começando e para quem já curte sneakers e quer comprar com mais segurança. Todos os termos técnicos são explicados.</p></details>
+      <details><summary>Os tênis da LGC são originais?</summary><p>Sim. Todos os produtos são originais e vendidos com nota fiscal e garantia.</p></details>
+    </div>
+  </section>
+
+  <!-- ===== CTA FINAL ===== -->
+  <section class="cta-final">
+    <div class="container">
+      <img src="img/logo-lgc-gradiente.png" alt="LGC">
+      <h2 class="titulo-secao">Pronto para encontrar o seu par?</h2>
+      <p class="texto-secao">Baixe o guia grátis e, quando quiser, chame a gente no WhatsApp para ver os modelos e tamanhos disponíveis no catálogo da LGC.</p>
+      <a class="btn btn-inline" href="#formulario">Quero o e-book grátis</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <img src="img/logo-lgc-branco.png" alt="LGC">
+    <nav>
+      <a href="https://wa.me/5515996642289" target="_blank" rel="noopener">WhatsApp (15) 99664-2289</a>
+      <a href="https://instagram.com/olucass.7z" target="_blank" rel="noopener">Instagram @olucass.7z</a>
+      <a href="#">Política de privacidade</a>
+    </nav>
+    <span>© 2026 LGC · Streetwear &amp; Sneakers</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
